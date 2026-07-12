@@ -1,6 +1,6 @@
 "use strict";
 
-const SESSION_DURATION_SECONDS = 5 * 60;
+const SESSION_DURATION_SECONDS = 10 * 60;
 const PHASE_DURATION_SECONDS = 4;
 const COMPLETE_CYCLE_SECONDS = PHASE_DURATION_SECONDS * 4;
 
@@ -176,11 +176,11 @@ function resetSession() {
     phaseLabel.textContent = "Ready";
     phaseText.textContent = "Press Start";
     phaseCountdown.textContent = "4";
-    timeRemaining.textContent = "05:00";
+    timeRemaining.textContent = "10:00";
     progressBar.style.width = "0%";
     progressTrack.setAttribute("aria-valuenow", "0");
     statusMessage.textContent =
-        "Your five-minute session is ready.";
+        "Your ten-minute session is ready.";
 
     setCirclePhase("hold-empty");
 
