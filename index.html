@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="A calming five-minute box-breathing exercise."
+    >
+
+    <title>Calm Box Breathing</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <main class="app-container">
+        <header>
+            <p class="eyebrow">Five-minute breathing exercise</p>
+            <h1>Calm Box Breathing</h1>
+
+            <p class="introduction">
+                Follow the circle and breathe slowly through each phase.
+            </p>
+        </header>
+
+        <section
+            class="breathing-card"
+            aria-labelledby="phaseText"
+        >
+            <div class="breathing-area">
+                <div
+                    id="breathingCircle"
+                    class="breathing-circle"
+                    aria-hidden="true"
+                >
+                    <div class="circle-center"></div>
+                </div>
+            </div>
+
+            <p id="phaseLabel" class="phase-label">
+                Ready
+            </p>
+
+            <h2 id="phaseText" class="phase-text">
+                Press Start
+            </h2>
+
+            <p id="phaseCountdown" class="phase-countdown">
+                4
+            </p>
+
+            <div
+                class="progress-track"
+                role="progressbar"
+                aria-label="Exercise progress"
+                aria-valuemin="0"
+                aria-valuemax="100"
+                aria-valuenow="0"
+            >
+                <div
+                    id="progressBar"
+                    class="progress-bar"
+                ></div>
+            </div>
+
+            <div class="time-information">
+                <span>Time remaining</span>
+                <strong id="timeRemaining">05:00</strong>
+            </div>
+
+            <div class="controls">
+                <button
+                    id="startButton"
+                    class="primary-button"
+                    type="button"
+                >
+                    Start
+                </button>
+
+                <button
+                    id="pauseButton"
+                    class="secondary-button"
+                    type="button"
+                    disabled
+                >
+                    Pause
+                </button>
+
+                <button
+                    id="resetButton"
+                    class="secondary-button"
+                    type="button"
+                >
+                    Reset
+                </button>
+            </div>
+        </section>
+
+        <p id="statusMessage" class="status-message" aria-live="polite">
+            Your five-minute session is ready.
+        </p>
+
+        <footer>
+            <p>
+                Stop the exercise if you feel dizzy or uncomfortable.
+            </p>
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
